@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>D25DIT092_SetA_Report — SwiftParcel</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 16mm;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        color: #2b1922;
+        background: #ffffff;
+        margin: 0;
+        padding: 24px;
+        line-height: 1.5;
+      }
+      .header {
+        border-bottom: 2px solid #b83b5e;
+        padding-bottom: 12px;
+        margin-bottom: 20px;
+      }
+      .header h1 {
+        margin: 0 0 6px;
+        font-size: 22px;
+        color: #2b1922;
+      }
+      .meta-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4px 16px;
+        font-size: 13px;
+        color: #6e5561;
+      }
+      .meta-grid strong {
+        color: #2b1922;
+      }
+      .section {
+        margin-bottom: 22px;
+        page-break-inside: avoid;
+      }
+      .section h2 {
+        font-size: 15px;
+        margin: 0 0 6px;
+        padding: 6px 10px;
+        background: #fdf2f6;
+        border-left: 4px solid #b83b5e;
+        color: #2b1922;
+      }
+      .caption {
+        font-size: 12.5px;
+        color: #6e5561;
+        margin: 0 0 8px;
+      }
+      .shot-box {
+        border: 1.5px dashed #e2b8c7;
+        border-radius: 8px;
+        background: #fcf7f9;
+        min-height: 180px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+        text-align: center;
+        overflow: hidden;
+      }
+      .shot-box img {
+        max-width: 100%;
+        max-height: 320px;
+        object-fit: contain;
+        border-radius: 4px;
+      }
+      .shot-placeholder {
+        font-size: 12px;
+        color: #6e5561;
+        font-family: ui-monospace, monospace;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 8px 0 12px;
+        font-size: 12.5px;
+      }
+      th,
+      td {
+        border: 1px solid #f1dce4;
+        padding: 6px 8px;
+        text-align: left;
+      }
+      th {
+        background: #fdf2f6;
+        color: #2b1922;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <h1>ITUE301 Practical Exam Report — SwiftParcel (Set A)</h1>
+      <div class="meta-grid">
+        <div><strong>Roll No:</strong> D25DIT092</div>
+        <div><strong>Batch:</strong> C (Set A)</div>
+        <div><strong>Subject:</strong> ITUE301 — Advanced Web Development Frameworks</div>
+        <div><strong>Repo:</strong> https://github.com/kanganpathak/itue301-exam-d25dit092-C-SETA.git</div>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2>1. MyParcelsPage — ParcelCards, Status Badges &amp; Filter</h2>
+      <p class="caption">Browser screenshot of <code>/my-parcels</code> showing status badges, optional EXPRESS tag, and filter dropdown.</p>
+      <div class="shot-box">
+        <img
+          src="./screenshots/01-my-parcels.png"
+          alt="MyParcelsPage Screenshot"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+        />
+        <div class="shot-placeholder" style="display:none;">
+          Place screenshot at: report/screenshots/01-my-parcels.png
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>2. Postman — POST /api/v1/parcels Returning 201 Created</h2>
+      <p class="caption">Postman request/response showing JWT auth, server-computed charge, and generated trackingId.</p>
+      <div class="shot-box">
+        <img
+          src="./screenshots/02-postman-create-parcel-201.png"
+          alt="Postman 201 Created"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+        />
+        <div class="shot-placeholder" style="display:none;">
+          Place screenshot at: report/screenshots/02-postman-create-parcel-201.png
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>3. Postman — 400 or 409 Error Response (Task 4)</h2>
+      <p class="caption">Postman showing validation error (400) from validateParcel or duplicate email conflict (409).</p>
+      <div class="shot-box">
+        <img
+          src="./screenshots/03-postman-error-400-409.png"
+          alt="Postman 400 or 409 Error"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+        />
+        <div class="shot-placeholder" style="display:none;">
+          Place screenshot at: report/screenshots/03-postman-error-400-409.png
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>4. Vite Build Output (AgentPanel Chunk) &amp; Network Tab (Slow 3G)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Chunk</th>
+            <th>File</th>
+            <th>Raw Size</th>
+            <th>Gzip Size</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Main Entry</td><td><code>dist/assets/index-BV8aj6ju.js</code></td><td>178.18 kB</td><td>57.61 kB</td></tr>
+          <tr><td>Lazy Route</td><td><code>dist/assets/AgentPanel-OyGr1FR5.js</code></td><td>2.47 kB</td><td>1.09 kB</td></tr>
+          <tr><td>Stylesheet</td><td><code>dist/assets/index-CMMV36mR.css</code></td><td>7.89 kB</td><td>2.22 kB</td></tr>
+        </tbody>
+      </table>
+      <div class="shot-box">
+        <img
+          src="./screenshots/04-build-and-slow3g.png"
+          alt="Build Output and Slow 3G Network Tab"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+        />
+        <div class="shot-placeholder" style="display:none;">
+          Place screenshot at: report/screenshots/04-build-and-slow3g.png
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>5. Postman Headers — X-Cache: MISS then X-Cache: HIT</h2>
+      <p class="caption">GET /api/v1/hubs response headers showing MISS (13 ms) followed by HIT (1 ms).</p>
+      <div class="shot-box">
+        <img
+          src="./screenshots/05-postman-xcache-miss-hit.png"
+          alt="Postman X-Cache MISS and HIT"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+        />
+        <div class="shot-placeholder" style="display:none;">
+          Place screenshot at: report/screenshots/05-postman-xcache-miss-hit.png
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>6. Backend Console — POST Logged Before [NOTIFY] done</h2>
+      <p class="caption">Terminal output showing non-blocking EventEmitter notification finishing ~2000 ms after HTTP 201.</p>
+      <div class="shot-box">
+        <img
+          src="./screenshots/06-console-notify-async.png"
+          alt="Console Log Async Notification"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+        />
+        <div class="shot-placeholder" style="display:none;">
+          Place screenshot at: report/screenshots/06-console-notify-async.png
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>7. MongoDB Compass / Atlas — Saved Parcel Document</h2>
+      <p class="caption">Document inside <code>swiftparcel.parcels</code> showing trackingId, customerId, originHubId, charge, and status.</p>
+      <div class="shot-box">
+        <img
+          src="./screenshots/07-mongodb-parcel.png"
+          alt="MongoDB Compass Saved Parcel"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+        />
+        <div class="shot-placeholder" style="display:none;">
+          Place screenshot at: report/screenshots/07-mongodb-parcel.png
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
